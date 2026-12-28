@@ -6,6 +6,23 @@ A hands-on CI/CD and Linux infrastructure case study demonstrating the migration
 
 [Live professional portfolio](https://richardmajek.com) · [LinkedIn](https://www.linkedin.com/in/richardmajek) · [Jenkins and GitLab infrastructure](https://github.com/Richard-Majek/jenkins-gitlab-infrastructure) · [NGINX reverse proxy](https://github.com/Richard-Majek/nginx-reverse-proxy) · [Java CI/CD project](https://github.com/Richard-Majek/java-application-cicd)
 
+## Latest Release — Website v1.2
+
+Released: December 28, 2026
+
+- Integrated six public infrastructure case studies.
+- Diagnosed and resolved a missing GitLab webhook.
+- Successfully triggered Jenkins build #6.
+- Validated source checksums and JavaScript syntax.
+- Automatically deployed the verified artifact to staging.
+- Promoted the approved artifact to production.
+- Retained build #5 for potential rollback.
+- Verified public HTTPS access and all six GitHub links.
+- Maintained SELinux enforcing mode.
+
+Production rollback failure testing and repeatable
+webhook delivery on subsequent pushes remain pending.
+
 ## Project at a glance
 
 | Area | Implementation |
