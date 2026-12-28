@@ -1,0 +1,31 @@
+# Generated artifacts
+dist/
+*.tar.gz
+*.tgz
+*.zip
+
+# Secrets and private infrastructure
+.env
+.env.*
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+known_hosts*
+credentials/
+secrets/
+
+# Diagnostics and private backups
+*.log
+*.pcap
+*.pcapng
+*.sql
+*.sql.gz
+backups/
+raw-logs/
+__pycache__/
+.DS_Store
+Thumbs.db
